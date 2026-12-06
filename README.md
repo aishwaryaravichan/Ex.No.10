@@ -53,7 +53,7 @@ The user provides basic agricultural information. The AI analyzes the given deta
 6. Fertilizer Management Guidance
 7. Sustainable Farming Suggestions
 
-## 3. PROMPT ENGINEERING PROCEDURE
+## 3.PROCEDURE
 
 ### Step 1: Problem Analysis
 
